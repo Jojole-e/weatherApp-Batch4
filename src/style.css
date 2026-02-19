@@ -1,0 +1,234 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+:root {
+  --button-color: #b3dfff;
+  --button-color-hover: #83b5d9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", "Roboto", "san-serif";
+}
+
+#app {
+  padding: 16px 18px;
+  background-image: url("../background.jpg");
+  background-size: contain;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+form {
+  display: flex;
+  gap: 12px;
+}
+
+.nav {
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  /* glass effect */
+  backdrop-filter: blur(5.6px);
+  -webkit-backdrop-filter: blur(5.6px);
+  border: 1px solid rgba(255, 255, 255, 0.19);
+
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+input {
+  width: 720px;
+  height: 44px;
+  border-radius: 16px;
+  border: none;
+  padding: 16px;
+  font-size: 16px;
+}
+
+button {
+  height: 44px;
+  padding: 12px 24px;
+  border-radius: 16px;
+  border: none;
+  font-size: 16px;
+  background-color: var(--button-color);
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover {
+  background-color: var(--button-color-hover);
+}
+
+.main {
+  display: flex;
+  /* border: 1px solid white; */
+  height: 100%;
+  gap: 24px;
+}
+
+/* left hands side  */
+
+aside {
+  color: white;
+  width: 320px;
+  padding: 16px 10px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 12px; */
+
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.19);
+  backdrop-filter: blur(7.800000190734863px);
+}
+
+#myleft {
+  list-style: none;
+  height: 100%;
+}
+
+#myleft li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  margin-top: 12px;
+  border-radius: 12px;
+  border: 1.7px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(3.5999999046325684px);
+}
+
+.aside-li-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.aside-li-left img {
+  width: 44px;
+  height: 44px;
+}
+
+/* the right hand side */
+
+main {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  /* border: 1px solid white; */
+  gap: 12px;
+}
+
+.forecastDiv {
+  height: 40%;
+  border: 1px solid white;
+  padding: 24px 32px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.19);
+  backdrop-filter: blur(7.800000190734863px);
+
+  display: flex;
+  gap: 6px;
+}
+
+.canvas {
+  height: 60%;
+  border: 1px solid white;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.19);
+  backdrop-filter: blur(7.800000190734863px);
+
+  padding: 24px;
+}
+.canvas p {
+  color: white;
+  font-size: 18px;
+}
+
+.forecastLeft {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.forecastLocation {
+  padding: 8px;
+}
+.country {
+  font-size: 16px;
+  color: white;
+  font-weight: 500;
+}
+.city {
+  font-size: 44px;
+  line-height: 80%;
+  color: white;
+  font-weight: 800;
+}
+
+.theForecast {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 32px;
+}
+.forecastTemp {
+  font-size: 72px;
+  color: white;
+}
+
+.line {
+  border: 1px solid white;
+  width: 1px;
+}
+
+.forecastProperties {
+  /* border: 1px solid white; */
+  width: 70%;
+  display: flex;
+  gap: 24px;
+  padding: 8px;
+}
+
+.forecastProperties ul {
+  list-style: none;
+  /* border: 1px solid white; */
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.forcastUl img {
+  width: 44px;
+  height: 44px;
+}
+.forecastProperties li {
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: space-between;
+}
+.canvas {
+  width: 100%;
+}
+
+#myChart {
+  width: 720px;
+}
