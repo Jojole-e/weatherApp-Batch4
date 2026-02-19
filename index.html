@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myweatherapp</title>
+    <script type="module" src="/src/main.js" defer></script>
+  </head>
+  <body>
+    <div id="app">
+      <!-- the search bar -->
+      <div class="nav">
+        <form action="">
+          <input type="text" placeholder="Search for a city or a location" />
+          <button type="submit">Search</button>
+        </form>
+      </div>
+      <!-- main div -->
+      <div class="main">
+        <aside>
+          <h4>Top Cities</h4>
+          <ul id="myleft"></ul>
+        </aside>
+        <main>
+          <!-- top  div -->
+          <div class="forecastDiv">
+            <div class="forecastLeft">
+              <div class="forecastLocation">
+                <!-- <div class="country">USA</div> -->
+                <div class="city" id="city"></div>
+              </div>
+              <div class="theForecast" id="theForecast"></div>
+            </div>
+            <div class="line"></div>
+            <div class="forecastProperties" id="forecastProperties"></div>
+          </div>
+          <div class="canvas">
+            <p>10 day Forecast</p>
+            <canvas id="myChart"></canvas>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
